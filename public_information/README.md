@@ -4,6 +4,12 @@ This folder contains public release materials for the Eye-AI External Review pro
 
 ## Files
 
+- `searching strategy.xlsx`: database-specific search strategies used to identify ophthalmic AI studies.
+  - Sheet: `Sheet1`.
+  - Columns: `Database`, `Topic`, `Search terms`, `Records retrieved (N)`.
+  - Databases: PubMed, Web of Science, and Scopus.
+  - Topics: diabetic retinopathy or diabetic macular edema, age-related macular degeneration, glaucoma using retinal images, glaucoma using anterior-segment images, retinopathy of prematurity, ocular surface disease, cataract, and oculomics.
+  - Database-specific limits and filters are included in the recorded search queries.
 - `includeList.xlsx`: list of 2,515 included articles.
   - `Sheet1`: 2,515 rows.
   - Columns: `ID`, `title`, `DOI`.

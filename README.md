@@ -6,7 +6,7 @@ Code, prompt tables, and public information for title/abstract screening and ful
 
 - `code/`: runnable scripts.
 - `prompts/`: prompt tables. The prompt contents are stored in spreadsheet files and are not duplicated as Python prompt files.
-- `public_information/`: public release materials, including the included-paper list and human gold-standard sensitivity-analysis files.
+- `public_information/`: public release materials, including the search strategies, included-paper list, and human gold-standard sensitivity-analysis files.
 
 ## Modules
 
@@ -18,6 +18,7 @@ Code, prompt tables, and public information for title/abstract screening and ful
 
 ## Public Information
 
+- `public_information/searching strategy.xlsx`: database-specific search strategies and retrieval counts for PubMed, Web of Science, and Scopus across eight ophthalmic topic groups.
 - `public_information/includeList.xlsx`: list of 2,515 included articles with ID, title, and DOI.
 - `public_information/sensitivity analysis/screen_analysis.xlsx`: human gold-standard sensitivity-analysis file for the Screen stage, 600 records.
 - `public_information/sensitivity analysis/external_identification.xlsx`: human gold-standard sensitivity-analysis file for the external-validation-identification stage, 457 records.
