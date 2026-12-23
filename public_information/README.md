@@ -13,6 +13,11 @@ This folder contains public release materials for the Eye-AI External Review pro
 - `includeList.xlsx`: list of 2,515 included articles.
   - `Sheet1`: 2,515 rows.
   - Columns: `ID`, `title`, `DOI`.
+- `commercial_ai_benchmark_sources.xlsx`: source references used to identify the internal-validation benchmarks of commercial ophthalmic AI systems.
+  - Sheet: `Commercial AI benchmarks`.
+  - Rows: 20.
+  - Columns: `Title`, `DOI`, `AI system`, `Disease`, `Metric`, `Source type`, `Source reference`.
+  - AI systems: AI-100, EyeWisdom, Medios AI, RetCAD, SELENA+, and VeriSee DR.
 - `sensitivity analysis/screen_analysis.xlsx`: human gold-standard sensitivity-analysis file for the title/abstract Screen stage.
   - Sheet: `screen_analysis`.
   - Rows: 600.
